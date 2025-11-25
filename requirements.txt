@@ -1,0 +1,21 @@
+# Core packet library
+scapy>=2.4.5
+
+# Network / system utilities (useful for monitoring and interface handling)
+netifaces>=0.11.0        # list network interfaces cross-platform
+psutil>=5.9.0            # process & system utilities (optional)
+pcapy>=0.11.4            # libpcap/WinPcap wrapper (optional)
+
+# HTTP / remote helpers (optional)
+requests>=2.28.0
+flask>=2.1.0             # optional: add a small web UI/API
+python-dotenv>=0.21.0    # manage env vars for configs
+
+# Logging / dev utilities
+loguru>=0.7.0            # alternative, easy logging (optional)
+colorama>=0.4.6          # colored console output (Windows-friendly)
+
+# Testing and packaging
+pytest>=7.0.0
+pyinstaller>=5.1
+pywin32; platform_system == "Windows"

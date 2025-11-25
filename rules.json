@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "action": "block",
+    "proto": "tcp",
+    "src_ip": "0.0.0.0/0",
+    "dst_ip": "192.168.1.100",
+    "src_port": null,
+    "dst_port": 22,
+    "direction": "in",
+    "comment": "Block incoming SSH to 192.168.1.100"
+  }
+]
